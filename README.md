@@ -1,0 +1,149 @@
+# Intelligent Used Car Valuation System
+
+## Project Information
+
+- **Project ID:** ML-001
+- **Domain:** Machine Learning
+- **Learning Type:** Supervised Learning
+- **Problem Type:** Regression
+- **Approach:** End-to-End ML Solution
+- **Status:** Under Development
+
+## Project Overview
+
+An end-to-end machine learning system designed to
+estimate used car prices based on vehicle specifications
+and historical pricing data.
+
+The project aims to implement the complete machine
+learning lifecycle, from data collection and preprocessing
+to model deployment, monitoring, and maintenance.
+
+## Project Objectives
+
+- Develop a reliable used car price prediction model.
+- Compare multiple regression algorithms.
+- Optimize model performance using hyperparameter tuning.
+- Implement Explainable AI for model predictions.
+- Track experiments and model performance.
+- Develop a complete ML-powered web application.
+- Implement MLOps and cloud deployment practices.
+
+## Planned Features
+
+- Used car price prediction
+- Estimated price range
+- Model explainability
+- Model comparison and evaluation
+- Experiment tracking
+- Prediction history
+- REST API
+- Interactive web application
+- Model monitoring and retraining
+
+## Technology Stack
+
+### Current Technologies
+
+- Python 3.12
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- SciPy
+- Statsmodels
+- Jupyter Notebook
+- Git
+
+### Planned Technologies
+
+- XGBoost
+- LightGBM
+- CatBoost
+- SHAP
+- LIME
+- Optuna
+- MLflow
+- DVC
+- FastAPI
+- PostgreSQL
+- Streamlit
+- Pytest
+- Docker
+- GitHub Actions
+- Microsoft Azure
+
+## Project Structure
+
+```text
+project/
+├── data/
+│   ├── raw/
+│   ├── interim/
+│   └── processed/
+├── notebooks/
+├── src/
+├── models/
+├── configs/
+├── tests/
+├── reports/
+│   └── figures/
+├── docs/
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
+
+## Environment Setup (Windows)
+
+Create a virtual environment:
+
+```powershell
+py -3.12 -m venv .venv
+```
+
+Activate the virtual environment:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install project dependencies:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+## Dataset
+
+Dataset selection is pending.
+
+## Model Performance
+
+Model training and evaluation are pending.
+
+## Project Development Status
+
+- [x] Development environment setup
+- [ ] Problem definition and business understanding
+- [ ] Requirement analysis
+- [ ] Data collection
+- [ ] Data understanding
+- [ ] Exploratory data analysis
+- [ ] Data preprocessing
+- [ ] Feature engineering and selection
+- [ ] Model training
+- [ ] Model evaluation and comparison
+- [ ] Hyperparameter tuning
+- [ ] Experiment tracking
+- [ ] Explainable AI
+- [ ] ML pipeline development
+- [ ] Application development
+- [ ] Software testing
+- [ ] Cloud deployment
+- [ ] Model monitoring
+
+## Project Status
+
+This project is currently under active development.
