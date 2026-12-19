@@ -94,6 +94,9 @@ project/
 ├── requirements.txt
 └── README.md
 ```
+## Project Documentation
+
+- [Phase 01 — Problem Definition & Business Understanding](docs/01_problem_definition_and_business_understanding.md)
 
 ## Environment Setup (Windows)
 
@@ -126,7 +129,7 @@ Model training and evaluation are pending.
 ## Project Development Status
 
 - [x] Development environment setup
-- [ ] Problem definition and business understanding
+- [x] Problem definition and business understanding
 - [ ] Requirement analysis
 - [ ] Data collection
 - [ ] Data understanding
