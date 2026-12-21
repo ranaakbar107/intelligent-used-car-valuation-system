@@ -97,6 +97,7 @@ project/
 ## Project Documentation
 
 - [Phase 01 — Problem Definition & Business Understanding](docs/01_problem_definition_and_business_understanding.md)
+- [Phase 02 — Requirement Analysis](docs/02_requirement_analysis.md)
 
 ## Environment Setup (Windows)
 
@@ -130,7 +131,7 @@ Model training and evaluation are pending.
 
 - [x] Development environment setup
 - [x] Problem definition and business understanding
-- [ ] Requirement analysis
+- [x] Requirement analysis
 - [ ] Data collection
 - [ ] Data understanding
 - [ ] Exploratory data analysis
