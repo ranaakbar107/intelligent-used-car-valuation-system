@@ -96,8 +96,9 @@ project/
 ```
 ## Project Documentation
 
-- [Phase 01 — Problem Definition & Business Understanding](docs/01_problem_definition_and_business_understanding.md)
+- [Phase 01 — Problem Definition & Business Understanding](docs01_problem_definition_and_business_understanding.md)
 - [Phase 02 — Requirement Analysis](docs/02_requirement_analysis.md)
+- [Phase 03 — Data Collection](docs/03_data_collection.md)
 
 ## Environment Setup (Windows)
 
@@ -121,7 +122,12 @@ python -m pip install -r requirements.txt
 
 ## Dataset
 
-Dataset selection is pending.
+- **Dataset:** Craigslist Used Cars Dataset
+- **Market:** United States
+- **Target Variable:** Price (USD)
+- **Data Versioning:** DVC
+
+[Dataset Source](https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data)
 
 ## Model Performance
 
@@ -132,7 +138,7 @@ Model training and evaluation are pending.
 - [x] Development environment setup
 - [x] Problem definition and business understanding
 - [x] Requirement analysis
-- [ ] Data collection
+- [x] Data collection
 - [ ] Data understanding
 - [ ] Exploratory data analysis
 - [ ] Data preprocessing
