@@ -15,10 +15,13 @@ __pycache__/
 .env.*
 !.env.example
 
-# Datasets
-data/raw/*
-data/interim/*
-data/processed/*
+# Dataset files
+data/raw/*.csv
+data/raw/*.zip
+data/interim/*.csv
+data/interim/*.parquet
+data/processed/*.csv
+data/processed/*.parquet
 
 # Trained models
 models/*
@@ -42,3 +45,12 @@ Thumbs.db
 
 # VS Code local settings
 .vscode/
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Allow DVC metadata
+!data/raw/*.dvc
+!data/raw/.gitignore
