@@ -55,6 +55,7 @@ to model deployment, monitoring, and maintenance.
 - Statsmodels
 - Jupyter Notebook
 - Git
+- DVC
 
 ### Planned Technologies
 
@@ -65,7 +66,6 @@ to model deployment, monitoring, and maintenance.
 - LIME
 - Optuna
 - MLflow
-- DVC
 - FastAPI
 - PostgreSQL
 - Streamlit
@@ -74,12 +74,16 @@ to model deployment, monitoring, and maintenance.
 - GitHub Actions
 - Microsoft Azure
 
+
 ## Project Structure
 
 ```text
 project/
+├── .dvc/
 ├── data/
 │   ├── raw/
+│   │   ├── vehicles.csv          # Local dataset (Git ignored)
+│   │   └── vehicles.csv.dvc      # DVC metadata
 │   ├── interim/
 │   └── processed/
 ├── notebooks/
@@ -90,10 +94,12 @@ project/
 ├── reports/
 │   └── figures/
 ├── docs/
+├── .dvcignore
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
+
 ## Project Documentation
 
 - [Phase 01 — Problem Definition & Business Understanding](docs01_problem_definition_and_business_understanding.md)
